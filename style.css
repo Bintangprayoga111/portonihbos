@@ -1,0 +1,180 @@
+body {
+  font-family:
+    16px/28px,
+    Arial,
+    sans-serif;
+  background-color: #8f8f8f;
+  color: #333;
+  background-image: url(alam.jpg);
+}
+
+.container {
+  width: 718px;
+  margin: 0 auto;
+  background-color: #fff;
+}
+
+.header {
+  padding: 20px;
+  padding-bottom: 5px;
+}
+
+.header .judul {
+  font-size: 40px;
+  font-weight: bold;
+}
+
+.header ul li {
+  display: inline-block;
+  margin-top: 20px;
+  margin-right: 5px;
+}
+
+.header a {
+  text-decoration: none;
+  color: black;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+.header a:hover {
+  background-color: lightblue;
+  color: black;
+}
+
+.hero {
+  height: fit-content;
+  width: fit-content;
+  background-image: url(img/hero.jpg);
+  background-size: cover;
+  background-position: 0 -180px;
+  border-top: 5px solid navy;
+  border-bottom: 5px solid navy;
+  
+}
+
+.content {
+  padding: 20px;
+}
+
+content h2 {
+  font-size: 25px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.content penulis {
+  font-size: 11px;
+  margin-bottom: -5px;
+}
+
+.content .penulis a {
+  text-decoration: none;
+  color: blue;
+}
+
+.content p {
+  font-size: 12px;
+  margin-bottom: 20px;
+}
+
+.footer {
+  background-color: #312e31;
+  padding: 10px;
+}
+
+.footer .copy {
+  font-size: 12px;
+  color: lightblue;
+  padding: 20px;
+  text-align: center;
+}
+
+.content .gambar1 {
+  width: 20px;
+  height: 20px;
+  border-radius: 10px;
+}
+
+/* 1. Tampilan Tablet & Layar Sedang (maksimal lebar 768px) */
+@media screen and (max-width: 768px) {
+  .container {
+    width: 95%; /* Mengubah lebar tetap 718px menjadi fleksibel mengikuti layar */
+  }
+
+  .hero {
+    background-position: center; /* Menyesuaikan posisi gambar hero agar tidak terpotong aneh */
+  }
+}
+
+/* 2. Tampilan HP / Mobile (maksimal lebar 480px) */
+@media screen and (max-width: 480px) {
+  .container {
+    width: 100%;
+  }
+
+  .header {
+    text-align: center;
+    padding: 15px;
+  }
+
+  .header .judul {
+    font-size: 28px; /* Mengecilkan ukuran judul utama agar muat di layar HP */
+  }
+
+  /* Mengubah menu navigasi menjadi vertikal atau lebih rapat */
+  .header ul {
+    padding: 0;
+  }
+
+  .header ul li {
+    display: block; /* Menu disusun ke bawah agar mudah diklik di layar sentuh */
+    margin-top: 10px;
+    margin-right: 0;
+  }
+
+  .header a {
+    display: block;
+    background-color: #f4f4f4; /* Tambahan background tipis agar terlihat seperti tombol */
+  }
+
+  .content {
+    padding: 15px;
+  }
+
+  .content h2 {
+    font-size: 20px;
+  }
+
+  .content p {
+    font-size: 14px; /* Memperbesar sedikit font paragraf agar nyaman dibaca di HP */
+    line-height: 1.6;
+  }
+}
+/* Tampilan Tablet & Layar Sedang */
+@media screen and (max-width: 768px) {
+  .container {
+    width: 95%;
+  }
+
+  .hero {
+    height: 250px; /* Membatasi tinggi gambar agar tidak terlalu panjang */
+    width: 100%;
+    background-position: center;
+    background-size: cover;
+  }
+}
+
+/* Tampilan HP*/
+@media screen and (max-width: 480px) {
+  /* ... kode lain tetap sama ... */
+
+  .hero {
+    height: 180px; /* Tinggi gambar dibuat lebih pendek lagi khusus layar HP */
+  }
+}
+.gambar{
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
